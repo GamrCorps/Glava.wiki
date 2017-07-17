@@ -26,7 +26,7 @@ Additionally, if _Glava_ wraps the code in a `class`, several other features are
  - `double d = 0d`
  - `float f = 0f`
  - `String s = ""`
- - `String t = ""`
+ - `String t = "\n"`
  - `String u = "abcdefghijklmnopqrstuvwxyz"`
  - `String U = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"`
  - `char c = 'A'`
