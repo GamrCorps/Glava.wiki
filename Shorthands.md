@@ -65,5 +65,6 @@ All of these arrays contain only the command-line arguments of that type.
  - `ύ` → `.length`
  - `ϋ` → `.size()`
  - `η` → `null`
+ - `ώ` → `};` (also a group closer)
 
 \* This shorthand opens a group.
