@@ -49,7 +49,7 @@ Shorthands are single- or double-character shortcuts that are replaced by longer
 ### Converted Arguments
 The shorthands `①②③④⑤⑥⑦⑧⑨⑩` are replaced with their corresponding command-line arguments, after attempting to convert them to another native type. For example, if the first argument is `12.34`, `①` will be replaced with `12.34` in the code.
 ### Converted Arguments Arrays
-All of these arrays contain only the command-line arguments of that time.
+All of these arrays contain only the command-line arguments of that type.
  - `Ⓑ` → `glava_args_boolean[` *
  - `Ⓒ` → `glava_args_char[` *
  - `Ⓓ` → `glava_args_double[` *
